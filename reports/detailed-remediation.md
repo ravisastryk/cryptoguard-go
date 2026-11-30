@@ -1,6 +1,6 @@
 # CryptoGuard-Go Detailed Remediation Guide
 
-**Generated:** 2026-11-23
+**Generated:** 2026-11-30
 
 This report provides detailed, actionable remediation steps for each identified vulnerability with code-level examples.
 
